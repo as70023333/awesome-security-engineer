@@ -1,8 +1,8 @@
-# 🛡️ Senior Security Engineer | Security Architect
+# Senior Security Engineer | Security Architect
 
 A comprehensive collection of production-ready security engineering tools and frameworks for multi-cloud environments. This repository contains enterprise-grade implementations for cloud security guardrails and zero-trust identity quarantine systems.
 
-## 📚 Overview
+## Overview
 
 This repository showcases my most recent security engineering projects:
 
@@ -16,7 +16,7 @@ All projects are designed for production deployment with comprehensive testing, 
 
 ---
 
-## 🛡️ Cloud Guardrail Engine
+## Cloud Guardrail Engine
 
 **Location:** [`cloud-guardrail-engine/`](./cloud-guardrail-engine/)
 
@@ -24,11 +24,11 @@ A Go-based CLI tool that evaluates Terraform plan JSON output against Open Polic
 
 ### Key Features
 
-- ✅ Multi-cloud policy support (AWS & Azure)
-- ✅ OPA Rego policy evaluation with unit tests
-- ✅ JSON-formatted compliance reports
-- ✅ CI/CD integration with GitHub Actions
-- ✅ Comprehensive test coverage
+- Multi-cloud policy support (AWS & Azure)
+- OPA Rego policy evaluation with unit tests
+- JSON-formatted compliance reports
+- CI/CD integration with GitHub Actions
+- Comprehensive test coverage
 
 ### Quick Start
 
@@ -82,7 +82,7 @@ cloud-guardrail-engine/
 
 ---
 
-## 🔐 Zero-Trust Quarantine Engine
+## Zero-Trust Quarantine Engine
 
 **Location:** [`zero-trust-quarantine/`](./zero-trust-quarantine/)
 
@@ -90,12 +90,12 @@ A production-ready FastAPI-based event-driven API daemon that listens for high-r
 
 ### Key Features
 
-- ✅ Instant cross-cloud session revocation (AWS STS & Azure Entra ID)
-- ✅ FastAPI webhook ingestion with token authentication
-- ✅ AWS IAM token issue time-based session invalidation
-- ✅ Azure Entra ID refresh token revocation
-- ✅ Kubernetes-ready with comprehensive manifests
-- ✅ Docker containerization with security hardening
+- Instant cross-cloud session revocation (AWS STS & Azure Entra ID)
+- FastAPI webhook ingestion with token authentication
+- AWS IAM token issue time-based session invalidation
+- Azure Entra ID refresh token revocation
+- Kubernetes-ready with comprehensive manifests
+- Docker containerization with security hardening
 
 ### Quick Start
 
@@ -182,7 +182,7 @@ zero-trust-quarantine/
 
 ---
 
-## 🚨 Autonomous SOC Analyst
+## Autonomous SOC Analyst
 
 **Location:** [`Security_Automation_Projects/autonomous-soc-analyst/`](https://github.com/as70023333/Security_Automation_Projects/tree/main/autonomous-soc-analyst)
 
@@ -190,12 +190,12 @@ A Tier-1 autonomous SOC analyst that turns a Defender/SIEM alert into **containm
 
 ### Key Features
 
-- ✅ Ingests Defender XDR (Graph + legacy MDE), Microsoft Sentinel, Splunk, and a generic SIEM schema
-- ✅ Rule-based triage: true/false positive/undetermined, critical→low severity, page vs. "in the queue" routing
-- ✅ Hash & IP enrichment across up to 8 real-time threat-intel feeds with consensus scoring
-- ✅ Containment: endpoint isolation, firewall IP block, AD/Entra account disable, file quarantine, forensics collection
-- ✅ Safety layer: fail-closed **kill switch**, capability/scope guardrails, runtime breakout + self-heal detection, tamper-evident hash-chained audit log, out-of-band admin paging
-- ✅ Human-in-the-loop approval for high-blast-radius actions; runs fully in a mock tenant with no credentials
+- Ingests Defender XDR (Graph + legacy MDE), Microsoft Sentinel, Splunk, and a generic SIEM schema
+- Rule-based triage: true/false positive/undetermined, critical→low severity, page vs. "in the queue" routing
+- Hash & IP enrichment across up to 8 real-time threat-intel feeds with consensus scoring
+- Containment: endpoint isolation, firewall IP block, AD/Entra account disable, file quarantine, forensics collection
+- Safety layer: fail-closed **kill switch**, capability/scope guardrails, runtime breakout + self-heal detection, tamper-evident hash-chained audit log, out-of-band admin paging
+- Human-in-the-loop approval for high-blast-radius actions; runs fully in a mock tenant with no credentials
 
 ### Quick Start
 
@@ -241,7 +241,7 @@ autonomous-soc-analyst/
 
 ---
 
-## 🧠 Sentinel Multi-Agent SOC Analyst
+## Sentinel Multi-Agent SOC Analyst
 
 **Location:** [`SentinelWork/Microsoft_Sentinel/Agents/Autonomous_SOC_Analyst/`](https://github.com/as70023333/SentinelWork/tree/main/Microsoft_Sentinel/Agents/Autonomous_SOC_Analyst)
 
@@ -249,13 +249,13 @@ A Microsoft Sentinel-native build of the autonomous Tier-1 analyst, structured a
 
 ### Key Features
 
-- ✅ Live Microsoft connectors over REST: Sentinel incidents API, Defender for Endpoint, Defender XDR advanced hunting, Log Analytics KQL, Microsoft Graph (Entra ID), on-prem AD via Azure Automation
-- ✅ 7 threat-intel feeds in parallel: Sentinel TI (Defender TI), VirusTotal, AbuseIPDB, AlienVault OTX, GreyNoise, MalwareBazaar, URLhaus
-- ✅ Discovers C2 infrastructure not in the alert (beaconing, sandbox results) and blocks it
-- ✅ IR policy as YAML: autonomy mode per action, protected hosts, tier-0 accounts, rate limits, kill switch, escalation rules
-- ✅ Web dashboard: on-call feed, approve / reject / override / **one-click rollback**, agent Gantt timeline
-- ✅ Deterministic verdicts; Claude optionally writes the report narrative but never decides an action
-- ✅ Demo mode with 5 scenarios (ransomware, phishing takeover, DC credential dump, false positive, brute force); 59 tests incl. live wiring against a fake Microsoft cloud
+- Live Microsoft connectors over REST: Sentinel incidents API, Defender for Endpoint, Defender XDR advanced hunting, Log Analytics KQL, Microsoft Graph (Entra ID), on-prem AD via Azure Automation
+- 7 threat-intel feeds in parallel: Sentinel TI (Defender TI), VirusTotal, AbuseIPDB, AlienVault OTX, GreyNoise, MalwareBazaar, URLhaus
+- Discovers C2 infrastructure not in the alert (beaconing, sandbox results) and blocks it
+- IR policy as YAML: autonomy mode per action, protected hosts, tier-0 accounts, rate limits, kill switch, escalation rules
+- Web dashboard: on-call feed, approve / reject / override / **one-click rollback**, agent Gantt timeline
+- Deterministic verdicts; Claude optionally writes the report narrative but never decides an action
+- Demo mode with 5 scenarios (ransomware, phishing takeover, DC credential dump, false positive, brute force); 59 tests incl. live wiring against a fake Microsoft cloud
 
 ### Quick Start
 
@@ -289,7 +289,7 @@ Autonomous_SOC_Analyst/
 
 ---
 
-## 🧰 SOC Toolkit
+## SOC Toolkit
 
 **Location:** [`soc-toolkit`](https://github.com/as70023333/soc-toolkit)
 
@@ -297,9 +297,9 @@ Five small, sharp tools that do the groundwork the autonomous SOC analysts above
 
 ### Key Features
 
-- ✅ **KQL hunting library** - 38 Sentinel and Defender XDR queries across 12 MITRE ATT&CK tactics, each with false-positive, tuning and response notes, linted in CI
-- ✅ **entra-audit** - stale accounts, users without MFA (or only phishable MFA), risky app consents, permanent privileged role assignments
-- ✅ **ioc-enrich** - extracts IPs, domains, URLs and hashes from any text (defanged is fine) and checks them against 9 threat-intel sources in parallel, with caching and rate limiting
+- **KQL hunting library** - 38 Sentinel and Defender XDR queries across 12 MITRE ATT&CK tactics, each with false-positive, tuning and response notes, linted in CI
+- **entra-audit** - stale accounts, users without MFA (or only phishable MFA), risky app consents, permanent privileged role assignments
+- **ioc-enrich** - extracts IPs, domains, URLs and hashes from any text (defanged is fine) and checks them against 9 threat-intel sources in parallel, with caching and rate limiting
 - ✅ **mde-health** - Defender for Endpoint coverage: offboarded or silent devices, never-onboarded devices, antivirus off or outdated, network protection off
 - ✅ **secrets-scan** - pre-commit hook and CI scanner with 30 built-in rules plus custom rules for your organization's own key formats; baseline and SARIF output
 - ✅ Fails partially, never silently: a missing permission or license skips one section and the report says what to grant
